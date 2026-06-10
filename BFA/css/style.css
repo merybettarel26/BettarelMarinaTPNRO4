@@ -1,0 +1,63 @@
+title {
+    color: blue;
+}
+p {
+    text-align:justify;
+    font-size: medium;
+    font-family: 'Times New Roman', Times, serif;
+}
+body {
+    background-color: #f9f9f9 ; 
+}
+
+h1 {
+    color: darkcyan;
+    font-size: 24 ;
+}
+
+ul {
+  list-style-type:armenian;
+  padding: 0;
+}
+
+li {
+  display:block; 
+
+}
+
+
+table {
+  border-collapse: collapse;
+  width: 60%;
+  margin: 0 auto;
+  text-align: center;
+}
+
+th, td {
+  border: 1px solid #444;
+  padding: 8px;
+}
+
+th {
+  background-color:darkcyan;
+}
+ 
+hr {
+  border: none;            
+  height: 2px;            
+  background-color: #444;  
+  margin: 20px 0;          
+}
+
+
+footer {
+  background-color: #1e88e5;   
+  color: #ffffff;             
+  text-align: center;       
+  padding: 15px;           
+  margin-top: 30px;        
+}
+
+footer p {
+  margin: 5px 0;           
+}
